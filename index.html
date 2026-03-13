@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="ru">
+<!-- Mirrored from giftsbattle.com/ by HTTrack Website Copier/3.x [XR&CO'2014], Fri, 13 Mar 2026 08:30:01 GMT -->
+<head>
+  <meta charset="UTF-8">
+  <meta content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" name="viewport">
+  <meta http-equiv="expires" content="0">
+  <meta http-equiv="pragma" content="no-cache">
+  <meta http-equiv="cache-control" content="no-cache, no-store, must-revalidate">
+  <meta http-equiv="cache-control" content="max-age=0">
+  <meta name="cache-control" content="no-cache, no-store, must-revalidate">
+  <meta name="pragma" content="no-cache">
+  <meta name="expires" content="0">
+  <link rel="preconnect" href="../telegram.org/index.html" crossorigin>
+  <link rel="dns-prefetch" href="../telegram.org/index.html">
+  <link rel="icon" type="image/png" href="favicon-96x96.png" sizes="96x96">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="shortcut icon" href="favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#000000">
+  <meta property="og:url" content="index.html">
+  <meta property="og:title" content="Gifts Battle — кейсы, апгрейды и промокоды">
+  <meta property="og:description" content="Открывай кейсы, участвуй в раздачах и апгрейдах на Gifts Battle.">
+  <meta property="og:image" content="cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta property="twitter:domain" content="">
+  <meta property="twitter:url" content="index.html">
+  <meta name="twitter:title" content="Gifts Battle — кейсы, апгрейды и промокоды">
+  <meta name="twitter:description" content="Открывай кейсы, участвуй в раздачах и апгрейдах на Gifts Battle.">
+  <meta name="twitter:image" content="cover.jpg">
+  <title>Gifts Battle — кейсы, апгрейды и промокоды</title>
+  <meta name="description" content="Открывай кейсы, участвуй в раздачах и апгрейдах на Gifts Battle.">
+  <meta name="robots" content="index,follow">
+
+  <script type="application/ld+json">{
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Gifts Battle",
+    "url": ""
+  }</script>
+
+  <script async src="../www.googletagmanager.com/gtag/js2174?id=G-SPCT9EWCMH"></script>
+  <script>function gtag(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],gtag("js",new Date),gtag("config","G-SPCT9EWCMH")</script>
+
+ <!-- 🛠️ Telegram Mock + API Mock для локальной разработки -->
+<script>
+  (function() {
+    var isLocal = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+    if (!isLocal) return;
+
+    // ── 1. Telegram WebApp Mock ──────────────────────────────
+    if (!window.Telegram?.WebApp?.initData) {
+      window.Telegram = {
+        WebApp: {
+          initData: "query_id=mock&user=%7B%22id%22%3A123456789%7D&auth_date=1700000000&hash=mockhash",
+          initDataUnsafe: {
+            query_id: "mock",
+            user: { id: 123456789, first_name: "Test", last_name: "User", username: "testuser", language_code: "ru", is_premium: true },
+            auth_date: 1700000000,
+            hash: "mockhash"
+          },
+          version: "7.0", platform: "tdesktop", colorScheme: "dark",
+          themeParams: { bg_color: "#000000", text_color: "#ffffff", button_color: "#2481cc", button_text_color: "#ffffff" },
+          isExpanded: true,
+          viewportHeight: window.innerHeight,
+          viewportStableHeight: window.innerHeight,
+          ready: function() { console.log("✅ Telegram.WebApp.ready()"); },
+          expand: function() {}, close: function() {},
+          enableClosingConfirmation: function() {}, disableClosingConfirmation: function() {},
+          setHeaderColor: function() {}, setBackgroundColor: function() {},
+          showAlert: function(msg, cb) { alert(msg); if(cb) cb(); },
+          showConfirm: function(msg, cb) { cb(confirm(msg)); },
+          showPopup: function(p, cb) { alert(p.message||p.title); if(cb) cb("ok"); },
+          openLink: function(url) { window.open(url,"_blank"); },
+          openTelegramLink: function(url) { window.open(url,"_blank"); },
+          MainButton: { text:"", isVisible:false, isActive:true, show:function(){}, hide:function(){}, enable:function(){}, disable:function(){}, setText:function(t){this.text=t;}, onClick:function(){}, offClick:function(){} },
+          BackButton: { isVisible:false, show:function(){}, hide:function(){}, onClick:function(){}, offClick:function(){} },
+          HapticFeedback: { impactOccurred:function(){}, notificationOccurred:function(){}, selectionChanged:function(){} },
+          CloudStorage: {
+            setItem: function(k,v,cb){ localStorage.setItem("tg_"+k,v); if(cb)cb(null,true); },
+            getItem: function(k,cb){ cb(null,localStorage.getItem("tg_"+k)); },
+            getItems: function(keys,cb){ cb(null,keys.map(function(k){return localStorage.getItem("tg_"+k);})); },
+            removeItem: function(k,cb){ localStorage.removeItem("tg_"+k); if(cb)cb(null,true); }
+          }
+        }
+      };
+    }
+
+    // ── 2. Fake User (мок-ответы API) ───────────────────────
+    var MOCK_USER = {
+      id: 123456789,
+      telegramId: 123456789,
+      username: "testuser",
+      firstName: "Test",
+      lastName: "User",
+      isPremium: true,
+      balance: 5000,
+      stars: 5000,
+      tickets: 10,
+      referralCode: "TESTREF",
+      referralCount: 3,
+      level: 5,
+      experience: 1200,
+      inventory: [],
+      createdAt: "2024-01-01T00:00:00.000Z"
+    };
+
+    // ── 3. Перехват fetch ────────────────────────────────────
+    var originalFetch = window.fetch;
+    window.fetch = function(url, options) {
+      var urlStr = typeof url === "string" ? url : url.toString();
+
+      // Авторизация
+      if (urlStr.includes("/auth") || urlStr.includes("/login")) {
+        console.log("🛠️ [MOCK] Auth запрос перехвачен:", urlStr);
+        return Promise.resolve(new Response(JSON.stringify({
+          success: true,
+          token: "mock_jwt_token_local_dev",
+          user: MOCK_USER
+        }), { status: 200, headers: { "Content-Type": "application/json" } }));
+      }
+
+      // Профиль пользователя
+      if (urlStr.includes("/user") || urlStr.includes("/profile") || urlStr.includes("/me")) {
+        console.log("🛠️ [MOCK] User запрос перехвачен:", urlStr);
+        return Promise.resolve(new Response(JSON.stringify({
+          success: true,
+          data: MOCK_USER,
+          user: MOCK_USER
+        }), { status: 200, headers: { "Content-Type": "application/json" } }));
+      }
+
+      // Кейсы
+      if (urlStr.includes("/cases") || urlStr.includes("/case")) {
+        console.log("🛠️ [MOCK] Cases запрос перехвачен:", urlStr);
+        return Promise.resolve(new Response(JSON.stringify({
+          success: true,
+          data: []
+        }), { status: 200, headers: { "Content-Type": "application/json" } }));
+      }
+
+      // Инвентарь
+      if (urlStr.includes("/inventory")) {
+        console.log("🛠️ [MOCK] Inventory запрос перехвачен:", urlStr);
+        return Promise.resolve(new Response(JSON.stringify({
+          success: true,
+          data: [],
+          items: []
+        }), { status: 200, headers: { "Content-Type": "application/json" } }));
+      }
+
+      // Всё остальное — пропускаем на реальный сервер
+      console.log("🌐 [REAL] Запрос на сервер:", urlStr);
+      return originalFetch.apply(this, arguments);
+    };
+
+    console.warn("🛠️ [DEV] Telegram + API Mock активен. Все /auth запросы перехвачены.");
+  })();
+</script>
+
+  <script type="module" crossorigin src="js/index.DCYppNrm.js"></script>
+  <link rel="stylesheet" crossorigin href="css/index.BSnJkFmc.css">
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="sitemap.xml">
+</head>
+<body>
+  <div id="root"></div>
+</body>
+<!-- Mirrored from minedrop-bonus.ru/ by HTTrack Website Copier/3.x [XR&CO'2014], Fri, 13 Mar 2026 08:30:04 GMT -->
+</html>
